@@ -1,0 +1,31 @@
+# CMake build directories and generated files
+/build/
+/build-*/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+
+# Compiled binaries and debug artifacts
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.o
+*.ilk
+*.pdb
+
+# IDE user-specific files
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+.vs/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
